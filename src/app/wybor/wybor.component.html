@@ -1,0 +1,10 @@
+<h3>Kategorie zdjęć</h3>
+<input type="checkbox" checked="true">Kwiaty
+<input type="checkbox" checked="true">Zwierzęta
+<input type="checkbox" checked="true">Rośliny
+@for(zdjecia of galeria; track 0){
+    <div>
+   <img [src]="zdjecia.filename" alt="zdjecia.alt" id="zdjecia.category"><br>
+   <h5>Pobrań: {{zdjecia.downloads}}</h5>
+   </div>
+}
